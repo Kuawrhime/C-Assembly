@@ -64,16 +64,16 @@ static int *search_pair(two_sum_ctx_t *ctx, int *return_size)
     return (NULL);
 }
 
-int *twoSum(int *nums, int numsSize, int target, int *returnSize)
+int *two_sum(int const *nums, int nums_size, int target, int *return_size)
 {
     two_sum_ctx_t ctx;
     int *res;
 
     ctx.nums = nums;
-    ctx.nums_size = numsSize;
+    ctx.nums_size = nums_size;
     ctx.target = target;
     build_table(&ctx);
-    res = search_pair(&ctx, returnSize);
+    res = search_pair(&ctx, return_size);
     release(ctx.keys, ctx.idx, ctx.used);
     return (res);
 }
