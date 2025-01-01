@@ -2,8 +2,6 @@
 ## KORO PROJECT, 2025
 ##
 ## File description:
-## Makefile for two_sum
-##
 
 SRC		=	two_sum.c
 

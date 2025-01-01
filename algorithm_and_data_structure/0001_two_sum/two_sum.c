@@ -1,9 +1,7 @@
 /*
 ** KORO PROJECT, 2025
-** LeetCode 1 - Two Sum
+** LeetCode 1  Two Sum
 ** File description:
-** Open-addressing hash map from value -> index, checking the complement
-** before inserting the current element
 */
 
 #include <stdlib.h>

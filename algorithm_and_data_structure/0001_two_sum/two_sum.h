@@ -1,8 +1,7 @@
 /*
 ** KORO PROJECT, 2025
-** LeetCode 1 - Two Sum
+** LeetCode 1  Two Sum
 ** File description:
-** two_sum declarations
 */
 
 #ifndef TWO_SUM_H_
