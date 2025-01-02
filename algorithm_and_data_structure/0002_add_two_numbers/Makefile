@@ -2,8 +2,6 @@
 ## KORO PROJECT, 2026
 ##
 ## File description:
-## Makefile for add_two_numbers
-##
 
 SRC		=	add_two_numbers.c
 
