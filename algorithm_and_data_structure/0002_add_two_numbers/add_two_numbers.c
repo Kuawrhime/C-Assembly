@@ -13,11 +13,11 @@ static int add_digits(list_node_t **l1, list_node_t **l2, int carry)
 
     if (*l1 != NULL) {
         sum += (*l1)->val;
-        *l1 = (*l1)>next;
+        *l1 = (*l1)->next;
     }
     if (*l2 != NULL) {
         sum += (*l2)->val;
-        *l2 = (*l2)>next;
+        *l2 = (*l2)->next;
     }
     return (sum);
 }
