@@ -1,8 +1,7 @@
 /*
 ** KORO PROJECT, 2026
-** LeetCode 3 - Longest Substring Without Repeating Characters
+** LeetCode 3  Longest Substring Without Repeating Characters
 ** File description:
-**
 */
 
 #ifndef LONGEST_SUBSTRING_WITHOUT_REPEATING_CHARACTERS_H_

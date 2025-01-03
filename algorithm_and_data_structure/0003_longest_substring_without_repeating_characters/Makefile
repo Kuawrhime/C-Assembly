@@ -2,8 +2,6 @@
 ## KORO PROJECT, 2026
 ##
 ## File description:
-## 
-##
 
 SRC		=	longest_substring_without_repeating_characters.c
 
