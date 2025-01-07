@@ -31,7 +31,7 @@ static void find_longest_center(char const *s, int len, int *best_start,
         cur_len = len1 > len2 ? len1 : len2;
         if (cur_len > *best_len) {
             *best_len = cur_len;
-            *best_start = i  (cur_len  1) / 2;
+            *best_start = i - (cur_len - 1) / 2;
         }
     }
 }
