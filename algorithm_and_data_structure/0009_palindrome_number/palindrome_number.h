@@ -7,6 +7,8 @@
 #ifndef PALINDROME_NUMBER_H_
     #define PALINDROME_NUMBER_H_
 
-int is_palindrome(int x);
+#include <stdbool.h>
+
+bool isPalindrome(int x);
 
 #endif /* !PALINDROME_NUMBER_H_ */
