@@ -32,9 +32,9 @@ static void merge_overlap(merge_overlap_ctx_t *ctx, int *i, int *start,
 {
     while (*i < ctx->intervals_size && ctx->intervals[*i][0] <= *end) {
         if (ctx->intervals[*i][0] < *start)
-            *start = ctx>intervals[*i][0];
+            *start = ctx->intervals[*i][0];
         if (ctx->intervals[*i][1] > *end)
-            *end = ctx>intervals[*i][1];
+            *end = ctx->intervals[*i][1];
         (*i)++;
     }
 }
@@ -68,7 +68,7 @@ int **insert_interval(insert_interval_args_t const *args,
     push_ctx_t push_ctx;
     merge_overlap_ctx_t merge_ctx;
 
-    *return_col_sizes = malloc(sizeof(int) * (args>intervals_size + 1));
+    *return_col_sizes = malloc(sizeof(int) * (args->intervals_size + 1));
     push_ctx.res = res;
     push_ctx.count = &count;
     push_ctx.col_sizes = return_col_sizes;
