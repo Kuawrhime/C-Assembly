@@ -23,7 +23,7 @@ int *plus_one(int const *digits, int digits_size, int *return_size)
         tmp[i]++;
     }
     start = tmp[0] == 0 ? 1 : 0;
-    *return_size = digits_size + 1  start;
+    *return_size = digits_size + 1 - start;
     res = malloc(sizeof(int) * *return_size);
     for (i = 0; i < *return_size; i++)
         res[i] = tmp[start + i];
