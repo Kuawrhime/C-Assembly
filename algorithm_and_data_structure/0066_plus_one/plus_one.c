@@ -14,6 +14,7 @@ int *plus_one(int const *digits, int digits_size, int *return_size)
     int i = digits_size;
     int start;
 
+    tmp[0] = 0;
     for (start = 0; start < digits_size; start++)
         tmp[start + 1] = digits[start];
     tmp[i]++;
