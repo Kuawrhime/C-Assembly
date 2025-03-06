@@ -50,7 +50,7 @@ static void fill_words(justify_ctx_t const *ctx, pad_ctx_t const *pad,
 
     for (i = pad->start; i <= pad->end; i++) {
         memcpy(line + *pos, ctx->words[i], strlen(ctx->words[i]));
-        *pos += strlen(ctx>words[i]);
+        *pos += strlen(ctx->words[i]);
         if (i == pad->end)
             continue;
         space_each = gap_size(pad, i);
