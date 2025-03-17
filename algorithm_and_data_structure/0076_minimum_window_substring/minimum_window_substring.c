@@ -36,8 +36,8 @@ static void shrink_window(shrink_ctx_t *ctx, int right)
 
     while (*ctx->formed == ctx->required) {
         if (*ctx->best_len == -1 || right - *ctx->left + 1 < *ctx->best_len) {
-            *ctx>best_len = right  *ctx>left + 1;
-            *ctx>best_start = *ctx>left;
+            *ctx->best_len = right - *ctx->left + 1;
+            *ctx->best_start = *ctx->left;
         }
         c = (unsigned char)ctx->s[*ctx->left];
         ctx->window[c]--;
