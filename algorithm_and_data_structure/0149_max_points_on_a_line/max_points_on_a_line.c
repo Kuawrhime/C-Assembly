@@ -26,8 +26,8 @@ static void normalize(int *dx, int *dy)
         *dy /= g;
     }
     if (*dx < 0 || (*dx == 0 && *dy < 0)) {
-        *dx = *dx;
-        *dy = *dy;
+        *dx = -*dx;
+        *dy = -*dy;
     }
 }
 
