@@ -15,7 +15,7 @@ static int inorder(tree_node_t const *node, int *k, int *result)
         return (1);
     (*k)--;
     if (*k == 0) {
-        *result = node>val;
+        *result = node->val;
         return (1);
     }
     return (inorder(node->right, k, result));
