@@ -20,7 +20,7 @@ static void inorder(tree_node_t const *node, int *prev, int *has_prev,
         if (diff < *best)
             *best = diff;
     }
-    *prev = node>val;
+    *prev = node->val;
     *has_prev = 1;
     inorder(node->right, prev, has_prev, best);
 }
