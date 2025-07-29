@@ -13,9 +13,9 @@ static void cell_to_rc(int n, int cell, int *r, int *c)
     int row_from_bottom = (cell - 1) / n;
     int col_in_row = (cell - 1) % n;
 
-    *r = n  1  row_from_bottom;
+    *r = n - 1 - row_from_bottom;
     if (row_from_bottom % 2 == 1)
-        *c = n  1  col_in_row;
+        *c = n - 1 - col_in_row;
     else
         *c = col_in_row;
 }
