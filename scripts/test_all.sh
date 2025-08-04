@@ -16,14 +16,22 @@ if ((${#makefiles[@]} == 0)); then
     exit 1
 fi
 
+cflags="${CFLAGS:--Wall -Wextra}"
+coverage_enabled="${COVERAGE:-0}"
 failures=()
 for makefile in "${makefiles[@]}"; do
     exercise_dir="$(dirname "$makefile")"
     printf '\n==> %s\n' "$exercise_dir"
-    if ! make -C "$exercise_dir" tests_run; then
+    if ! make -C "$exercise_dir" "CFLAGS=$cflags" tests_run; then
         failures+=("$exercise_dir")
     fi
 done
+
+if [[ "$coverage_enabled" == "1" ]]; then
+    gcovr --root "$project_root" \
+        --filter '^algorithm_and_data_structure/.*\.c$' \
+        --exclude '.*/unit_test/.*' --txt-summary
+fi
 
 printf '\nTested %d exercise suites.\n' "${#makefiles[@]}"
 if ((${#failures[@]} > 0)); then

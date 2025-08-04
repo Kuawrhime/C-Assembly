@@ -28,7 +28,10 @@ jobs:
       - name: Install build and test dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install --yes build-essential libcriterion-dev
+          sudo apt-get install --yes build-essential libcriterion-dev gcovr
 
-      - name: Compile and run every exercise test suite
+      - name: Compile, test and report coverage for every exercise
+        env:
+          COVERAGE: "1"
+          CFLAGS: "-Wall -Wextra -O0 --coverage"
         run: make tests_run
